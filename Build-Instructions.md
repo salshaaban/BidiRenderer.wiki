@@ -105,8 +105,8 @@ Qt5 -> Open Qt Project File (.pro)
 When you try to run the application after building, it will complain about a missing fribidi.dll. You can find it in the other zip file. Just extract it to the same directory as BidiRenderer.exe
 
 
-##For the MingW version of Qt:
-You can build the dependencies from source using MingW + MSys, and you will need pkg-config.
+##For the MinGW version of Qt:
+You can build the dependencies from source using MinGW + MSYS, and you will need pkg-config.
 The only issue I had, as far as I can remember, was caused by a missing pkg.m4 while building FriBidi. I downloaded the source archive of pkg-config and extracted pkg.m4 to `<MinGW root>\share\aclocal`
 
 
