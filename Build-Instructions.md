@@ -76,7 +76,7 @@ The "libs" zip file contains the headers and library files we need. Let's say yo
 
 ```
 C:\deps\include
-C:\deps\libs
+C:\deps\lib
 ```
 
 You should then set the variables in BidiRenderer.pro as follows:
